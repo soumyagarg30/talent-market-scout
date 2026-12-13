@@ -87,7 +87,7 @@ Each completed run saves a readable brief (`brief.md`), structured results (`bri
 | Ask Scout | Which employers or excerpts support an answer within the selected listings? |
 | JD review | Which requirements need clarification, and how often do the requested skills appear together? |
 
-See the [worked example](docs/demo.md) and [Explore calculations](docs/explorer.md). The hiring outlook estimates employer competition from posting activity. It cannot measure candidate availability or predict time to hire.
+See [Explore calculations](docs/explorer.md) for details on matching and scoring. The hiring outlook estimates employer competition from posting activity. It cannot measure candidate availability or predict time to hire.
 
 ## Development and testing
 

@@ -1,6 +1,6 @@
 # Research explorer
 
-The explorer is a separate client and read-only API. It loads one completed report by ID, joins relevant analysis to postings by ID and validates the posting and pay counts. It never calls a jobs tool. Browsers keep scenarios, draft text and chat in the current page. Switching reports or reloading clears them. The two sample exports under samples contain job excerpts, derived fields and public listing links collected on 12 December 2026. They travel with the local assignment archive. No credentials or private research database are included.
+The explorer is a separate client and read-only API. It loads one completed report by ID, joins relevant analysis to postings by ID and validates the posting and pay counts. It never calls a jobs tool. Browsers keep scenarios, draft text and chat in the current page. Switching reports or reloading clears them. The two sample exports under samples contain job excerpts, derived fields and public listing links collected on 12 December 2026. Both samples work without credentials or a local research database.
 
 ## Offer and scenario calculations
 
@@ -10,7 +10,7 @@ Any failed check puts the listing outside. Otherwise a missing observation puts 
 
 ## Ask Scout
 
-The browser can restrict a follow-up to cited IDs. The API rejects IDs outside the selected report. Python handles supported salary, skill, location, employer and count questions. This is a limited intent matcher. Check the displayed evidence when combining several conditions. General questions use a weighted combination of token overlap and cosine similarity from local Nomic embeddings. The four highest qualifying excerpts provide candidate passages. Ollama selects indices. The server validates the indices and displays original text, so generated prose cannot introduce a new salary or fabricated quote. If models are unavailable, keyword and extractive fallbacks are labelled. An excerpt may be relevant without completely answering a question.
+The browser can restrict a follow-up to cited IDs. The API rejects IDs outside the selected report. Python handles supported salary, skill, location, employer and count questions. This is a limited intent matcher. Check the displayed evidence when combining several conditions. General questions use a weighted combination of token overlap and cosine similarity from local Nomic embeddings. The four highest qualifying excerpts provide candidate passages. Ollama selects indices. The server checks each selected index and quotes the matching passage directly. If models are unavailable, keyword and extractive fallbacks are labelled. An excerpt may be relevant without completely answering a question.
 
 ## Draft review
 

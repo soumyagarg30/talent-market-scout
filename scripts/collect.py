@@ -1,4 +1,4 @@
-"""Collect one page per selected playbook market, with no HTTP retries."""
+"""Fetch one Adzuna page per sample market without retries."""
 
 from tenacity import stop_after_attempt
 from src.tools import adzuna

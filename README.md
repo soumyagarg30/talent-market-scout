@@ -66,47 +66,24 @@ python -c 'from src.storage import history;import json;print(json.dumps([r for r
 
 ## Architecture
 
-Generated with `build().get_graph().draw_mermaid()` for the default CLI path. The web app adds approve_plan between plan_search and fetch_postings.
-
 ```mermaid
----
-config:
-  flowchart:
-    curve: linear
----
-graph TD;
-	__start__([<p>__start__</p>]):::first
-	intake(intake)
-	clarify(clarify)
-	plan_search(plan_search)
-	fetch_postings(fetch_postings)
-	broaden_search(broaden_search)
-	analyse_batch(analyse_batch)
-	merge_analysis(merge_analysis)
-	write_brief(write_brief)
-	render_outputs(render_outputs)
-	approve_plan(approve_plan)
-	dispatch(dispatch)
-	__end__([<p>__end__</p>]):::last
-	__start__ --> intake;
-	analyse_batch --> merge_analysis;
-	approve_plan --> fetch_postings;
-	broaden_search --> fetch_postings;
-	clarify --> intake;
-	dispatch -.-> analyse_batch;
-	dispatch -.-> merge_analysis;
-	fetch_postings --> dispatch;
-	intake -.-> clarify;
-	intake -.-> plan_search;
-	merge_analysis -.-> broaden_search;
-	merge_analysis -.-> write_brief;
-	plan_search -.-> approve_plan;
-	plan_search -.-> fetch_postings;
-	write_brief --> render_outputs;
-	render_outputs --> __end__;
-	classDef default fill:#f2f0ff,line-height:1.2
-	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
+flowchart TD
+    intake[Read hiring request] --> clear{Request clear?}
+    clear -->|No| clarify[Ask for clarification]
+    clarify -->|Resume same thread| intake
+    clear -->|Yes| plan[Plan search]
+    plan -->|Browser or approval required| approve[Review and edit plan]
+    plan -->|CLI without approval| fetch[Search Adzuna and remove duplicates]
+    approve --> fetch
+    fetch --> dispatch{New postings?}
+    dispatch -->|Yes| analyse[Analyse in batches]
+    dispatch -->|No| merge[Merge evidence]
+    analyse --> merge
+    merge --> coverage{Enough relevant postings?}
+    coverage -->|No, retry available| broaden[Broaden search]
+    broaden --> fetch
+    coverage -->|Yes or stop condition reached| brief[Write and validate brief]
+    brief --> export[Save Markdown, JSON and evidence]
 ```
 
 - frontend/ contains the responsive HTML, CSS and JavaScript client. app.py provides the Starlette API and a local job queue.

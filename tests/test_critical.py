@@ -1,4 +1,4 @@
-"""Regression coverage for assessment audit findings, with no external requests."""
+"""Offline regression tests for search, analysis and reporting."""
 
 import json
 from pathlib import Path

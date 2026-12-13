@@ -1,0 +1,2 @@
+- Which specific role (e.g. Software Engineer or Civil Engineer)? — Software Engineer
+- Which city and country (e.g. Austin, US)? — Austin, TX

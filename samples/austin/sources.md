@@ -1,0 +1,51 @@
+# Relevant Adzuna listings
+
+- [Confluent - Staff Software Engineer - Infrastructure](https://www.adzuna.com/land/ad/5996272974) — IBM, Austin, Travis County
+- [Confluent Senior Software Engineer II, Secure Compute](https://www.adzuna.com/land/ad/5996272946) — IBM, Austin, Travis County
+- [Software Engineer](https://www.adzuna.com/land/ad/5975947797) — Jobot, Austin, Travis County
+- [Architect Software Engineer](https://www.adzuna.com/land/ad/5994772344) — Housecall Pro, Bee Cave, Travis County
+- [Staff Software Engineer](https://www.adzuna.com/land/ad/5996233668) — dbt Labs, Bee Cave, Travis County
+- [Principal Software Engineer](https://www.adzuna.com/land/ad/5994422570) — Jobot, Austin, Travis County
+- [Java Software Engineer](https://www.adzuna.com/land/ad/5996234281) — Charles Schwab, Bee Cave, Travis County
+- [Senior Staff Software Engineer](https://www.adzuna.com/land/ad/5994772126) — Housecall Pro, Bee Cave, Travis County
+- [Senior Software Engineer, Orchestration](https://www.adzuna.com/land/ad/5988225894) — dbt Labs, Bee Cave, Travis County
+- [Wireless Software Engineer](https://www.adzuna.com/land/ad/5989975507) — Congensys Corp., Bee Cave, Travis County
+- [Wireless Software Engineer](https://www.adzuna.com/land/ad/5993735106) — SIGNin Solutions Inc., Bee Cave, Travis County
+- [Wireless Software Engineer](https://www.adzuna.com/land/ad/5989978241) — Rapsys Technologies, Bee Cave, Travis County
+- [Principal Platform Software Engineer](https://www.adzuna.com/land/ad/5989973342) — Oracle Corporation, Bee Cave, Travis County
+- [Senior Platform Software Engineer](https://www.adzuna.com/land/ad/5973283151) — Oracle Corporation, Bee Cave, Travis County
+- [Principal Software Engineer - Search Infra](https://www.adzuna.com/land/ad/5993502432) — Elastic, Bee Cave, Travis County
+- [Senior Principal Software Engineer, Ruby](https://www.adzuna.com/land/ad/5983861164) — Procore, Bee Cave, Travis County
+- [Senior Software Engineer, AI Platform](https://www.adzuna.com/land/ad/5983862005) — Procore, Bee Cave, Travis County
+- [Principal Software Engineer - Vector Search](https://www.adzuna.com/land/ad/5993502929) — Elastic, Bee Cave, Travis County
+- [Principal Software Engineer - Infrastructure Platform](https://www.adzuna.com/land/ad/5983861431) — Procore, Bee Cave, Travis County
+- [Senior Software Engineer - Performance Tuning](https://www.adzuna.com/land/ad/5993502952) — Elastic, Bee Cave, Travis County
+- [Principal Software Engineer - Performance Tuning](https://www.adzuna.com/land/ad/5993502930) — Elastic, Bee Cave, Travis County
+- [Principal Software Engineer - Storage Engine](https://www.adzuna.com/land/ad/5993502129) — Elastic, Bee Cave, Travis County
+- [Senior Software Engineer - Vector Search](https://www.adzuna.com/land/ad/5993502878) — Elastic, Bee Cave, Travis County
+- [C++ Software Engineer- Global Market Maker](https://www.adzuna.com/land/ad/5988076392) — Oxford Knight, Bee Cave, Travis County
+- [Senior Integration Software Engineer](https://www.adzuna.com/land/ad/5998555187) — Apex Systems, Bee Cave, Travis County
+- [Software Engineer(C,C++)](https://www.adzuna.com/land/ad/5963697715) — CompNova, Bee Cave, Travis County
+- [Senior Software Engineer II, Cloud Security](https://www.adzuna.com/land/ad/5993502239) — Qualia, Bee Cave, Travis County
+- [Senior Software Engineer, Core Infrastructure](https://www.adzuna.com/land/ad/6000390924) — Oracle Corporation, Bee Cave, Travis County
+- [Senior Lead Software Engineer – Java/Backend](https://www.adzuna.com/land/ad/5991299887) — Charles Schwab, Bee Cave, Travis County
+- [Senior Software Engineer – Java & API Security](https://www.adzuna.com/land/ad/5991300544) — Charles Schwab, Bee Cave, Travis County
+- [Senior Application Software Engineer, NetSuite SuiteBilling](https://www.adzuna.com/land/ad/5990067081) — Oracle Corporation, Bee Cave, Travis County
+- [Senior Software Engineer - Query Engine, Database Internals](https://www.adzuna.com/land/ad/5993502454) — Elastic, Bee Cave, Travis County
+- [Senior Software Engineer - IAM - Control Plane - Platform](https://www.adzuna.com/land/ad/5993502328) — Elastic, Bee Cave, Travis County
+- [Senior Software Engineer - Serverless - Platform Control Plane](https://www.adzuna.com/land/ad/5993502250) — Elastic, Bee Cave, Travis County
+- [Principal Software Engineer I - Platform Billing Core](https://www.adzuna.com/land/ad/5993502921) — Elastic, Bee Cave, Travis County
+- [Senior Software Engineer - Storage Engine, Database Internals](https://www.adzuna.com/land/ad/5993502915) — Elastic, Bee Cave, Travis County
+- [Senior Staff Software Engineer, Browser (New Products)](https://www.adzuna.com/land/ad/5963355421) — Mozilla, Bee Cave, Travis County
+- [Full Stack Software Engineer - AI @ Austin, TX](https://www.adzuna.com/land/ad/5989972318) — VBEST Software Inc, Bee Cave, Travis County
+- [Senior Software Engineer - Java, Google Cloud Platform](https://www.adzuna.com/land/ad/5998545109) — Apex Systems, Bee Cave, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5989004465) — Tek Ninjas, Dessau, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5964988857) — h2o.ai, Austin, Travis County
+- [Principal Software Engineer I - CI/CD - Platform Engineering Productivity](https://www.adzuna.com/land/ad/5993502319) — Elastic, Bee Cave, Travis County
+- [Software Engineer](https://www.adzuna.com/land/ad/5980531765) — webAI, Austin, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5999307225) — Emerson, Balcones, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5966895741) — Sustainment, Austin, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5998097841) — Emerson, Tarrytown, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5991316867) — Coinbase, Tarrytown, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5968756436) — Legible Policy, Austin, Travis County
+- [Software Engineer](https://www.adzuna.com/details/5992379691) — Wert Group, Austin, Travis County

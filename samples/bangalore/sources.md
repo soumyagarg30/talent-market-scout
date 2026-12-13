@@ -1,0 +1,48 @@
+# Relevant Adzuna listings
+
+- [Data Analyst](https://www.adzuna.in/details/5983734064) — Smiths Detection, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5969568911) — Eurofins GSC IT DC, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5989783492) — India’s first online school, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5987239980) — ascendion, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5972370915) — Gururo, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5999173526) — HSBC, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5982300432) — IBM, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5963066900) — CertifyOS, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5964774530) — Fam, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5972408749) — Aditi Tech Consulting Private Limited, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5979238099) — Zimmer Biomet, Bangalore, Karnataka
+- [Data Analyst](https://www.adzuna.in/details/5995666089) — Danaher Corporation, Bangalore, Karnataka
+- [Senior Data Analyst](https://www.adzuna.in/details/5996767200) — Smiths Detection, Bangalore, Karnataka
+- [Sr. Data Analyst](https://www.adzuna.in/details/5987233012) — Time Hack Consulting, Bangalore, Karnataka
+- [Senior Data Analyst](https://www.adzuna.in/details/5988869393) — Eurofins GSC IT DC, Bangalore, Karnataka
+- [Data Analyst II](https://www.adzuna.in/details/5996252513) — MiQ, Bangalore, Karnataka
+- [Senior Data Analyst](https://www.adzuna.in/details/5997996462) — Scripbox, Richmond Town, Bangalore
+- [Data Analyst- Finance](https://www.adzuna.in/details/5991319463) — Paytm, Bangalore, Karnataka
+- [(Senior) Data Analyst](https://www.adzuna.in/details/5986177203) — Euromonitor, Bangalore, Karnataka
+- [Senior Data Analyst](https://www.adzuna.in/details/5970531286) — Noora Health, Indiranagar, Bangalore
+- [Senior Data Analyst](https://www.adzuna.in/details/5994548741) — 7-Eleven Global Solution Center – India, Bangalore, Karnataka
+- [AI Data Analyst](https://www.adzuna.in/details/5973111570) — Rockwell Automation, Bangalore, Karnataka
+- [Senior Data Analyst](https://www.adzuna.in/details/5990723811) — Epsilon, Ramakrishna Hegde Nagar, Bangalore
+- [Senior Data Analyst](https://www.adzuna.in/details/5987462482) — Target, Bangalore, Karnataka
+- [Clinical Data Analyst](https://www.adzuna.in/details/5964494066) — HyrHub, Bangalore, Karnataka
+- [DATA ANALYST L3](https://www.adzuna.in/details/5983333533) — Wipro, Bangalore, Karnataka
+- [Clinical Data Analyst II](https://www.adzuna.in/details/5995667225) — Labcorp, Bangalore, Karnataka
+- [Blockchain Reference Data Analyst](https://www.adzuna.in/details/5975254354) — Lukka, Bangalore, Karnataka
+- [Intern - Associate Data Analyst](https://www.adzuna.in/details/5992087736) — Labcorp, Bangalore, Karnataka
+- [Senior Clinical Data Analyst](https://www.adzuna.in/details/5963084588) — HyrHub, Bangalore, Karnataka
+- [Finance and Strategy Data Analyst](https://www.adzuna.in/details/5964782207) — Stripe, Bangalore, Karnataka
+- [Data Analyst -Technical Lead](https://www.adzuna.in/details/5963463980) — RGBSI, Bangalore, Karnataka
+- [BI/Data Analyst - Power Platform](https://www.adzuna.in/details/5988869388) — Eurofins GSC IT DC, Bangalore, Karnataka
+- [Data Analyst-IDI-CSR COE](https://www.adzuna.in/details/5993508417) — Sattva Consulting, Bangalore, Karnataka
+- [Data Analyst- MIS and Tableau specialist](https://www.adzuna.in/details/5997131553) — Citigroup, Bangalore, Karnataka
+- [Business Analyst Data Analyst JobID JC0015828](https://www.adzuna.in/details/5967974292) — WLEN WorldJobs LLP, Bangalore, Karnataka
+- [Lead, Digital Governance and IT Data Analyst](https://www.adzuna.in/details/5996926719) — Schneider Electric, Bangalore, Karnataka
+- [Data Operation Analyst](https://www.adzuna.in/details/5993596793) — Acme Services Private Limited, Richmond Town, Bangalore
+- [Data Analyst and Auditor Support - Environment Health and Safety](https://www.adzuna.in/details/5972595057) — 3M, Bangalore, Karnataka
+- [Data Visualization - Analyst](https://www.adzuna.in/details/5986479610) — JPMorganChase, Bangalore, Karnataka
+- [Data Management Analyst](https://www.adzuna.in/details/5989786317) — Weekday, Bangalore, Karnataka
+- [Senior Data Analyst, Ingredients (6 Months Fixed Contract)](https://www.adzuna.in/details/5993356835) — Euromonitor, Bangalore, Karnataka
+- [Senior Data Governance Analyst](https://www.adzuna.in/details/5988271203) — Finastra Technology, Bangalore, Karnataka
+- [Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President](https://www.adzuna.in/details/5984919007) — State Street, Bangalore, Karnataka
+- [Data Science Analyst - Cigna Healthcare](https://www.adzuna.in/details/5985833675) — The Cigna Group, Bangalore, Karnataka
+- [Sr. Data Research Analyst II](https://www.adzuna.in/details/5965395340) — RELX INC, Bangalore, Karnataka

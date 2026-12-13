@@ -20,3 +20,5 @@ presentation/
 *.mp4
 *.pdf
 !docs/Scout-Write-up.pdf
+
+node_modules/

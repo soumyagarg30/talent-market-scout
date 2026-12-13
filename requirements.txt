@@ -1,0 +1,11 @@
+langgraph>=1.1,<2
+langchain>=1,<2
+langchain-ollama>=1,<2
+pydantic>=2,<3
+python-dotenv
+httpx
+tenacity
+starlette>=1.0
+uvicorn
+pytest
+langgraph-checkpoint-sqlite>=3,<4

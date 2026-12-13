@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scout · Talent market research</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#new" class="brand"
+          ><svg
+            viewBox="0 0 40 40"
+            width="38"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          >
+            <circle cx="20" cy="20" r="17" />
+            <path d="M30 20a10 10 0 1 1-10-10M20 20 33 7" />
+            <circle cx="20" cy="20" r="3" fill="currentColor" /></svg
+          >Scout</a
+        >
+        <a href="#new" id="new">Research</a
+        ><a href="#history" id="history">History</a
+        ><a href="/explore.html">Explore</a
+        ><button class="quiet" id="connect"><i></i>Connections</button>
+      </nav>
+    </header>
+    <main>
+      <div id="notice" role="alert" hidden></div>
+      <div id="view"></div>
+    </main>
+    <dialog>
+      <form method="dialog">
+        <button class="quiet" aria-label="Close">×</button>
+      </form>
+      <h2>Connections</h2>
+      <div id="details"></div>
+      <button id="refresh">Check again</button>
+    </dialog>
+    <template id="home">
+      <section class="hero">
+        <div class="eyebrow">Talent market research</div>
+        <h1>Where are you hiring?</h1>
+        <p>Explore demand, pay and skills using real job postings.</p>
+        <svg class="map" viewBox="0 0 440 260" aria-hidden="true">
+          <defs>
+            <pattern
+              id="dots"
+              width="11"
+              height="11"
+              patternUnits="userSpaceOnUse"
+            >
+              <circle r="1.1" cx="5" cy="5" fill="#86bab2" />
+            </pattern>
+            <linearGradient id="beam">
+              <stop stop-color="#21b99c" stop-opacity="0" />
+              <stop offset="1" stop-color="#10a38c" stop-opacity=".28" />
+            </linearGradient>
+          </defs>
+          <rect width="440" height="260" fill="url(#dots)" />
+          <g
+            transform="translate(241 149)"
+            stroke="#79bcb0"
+            stroke-width=".8"
+            fill="none"
+          >
+            <circle r="44" />
+            <circle r="84" />
+            <circle r="124" />
+            <circle r="164" />
+            <path d="M-200 0H200M0-170V170" stroke-dasharray="4 5" />
+            <path
+              d="M0 0L-16-123A124 124 0 0 1 99-75Z"
+              fill="url(#beam)"
+              stroke="none"
+            />
+            <path d="M0 0 99-75" stroke="#00866e" stroke-width="2" />
+            <g fill="#087f71" stroke="#b7e4d8" stroke-width="6">
+              <circle r="8" />
+              <circle cx="-67" cy="-51" r="7" />
+              <circle cx="112" cy="52" r="8" />
+              <circle cx="-119" cy="32" r="6" />
+            </g>
+            <path
+              d="M68-51C61-62 46-75 46-88a22 22 0 1 1 44 0C90-75 75-62 68-51"
+              fill="#093c38"
+              stroke="none"
+            />
+            <circle cx="68" cy="-88" r="8" fill="#95f2cf" stroke="none" />
+          </g>
+        </svg>
+      </section>
+      <form class="card rise" id="research">
+        <div class="row">
+          <h2>New search</h2>
+          <small>Step 1 of 3</small>
+        </div>
+        <div class="grid">
+          <label
+            >Job title<input
+              name="role"
+              placeholder="e.g. Data Analyst"
+              required
+              maxlength="120" /></label
+          ><label
+            >Location<input
+              name="location"
+              placeholder="City and country"
+              required
+              maxlength="120"
+          /></label>
+        </div>
+        <div class="grid three">
+          <label
+            >Seniority<select name="seniority">
+              <option value="">Any level</option>
+              <option>Intern</option>
+              <option>Junior</option>
+              <option>Mid-level</option>
+              <option>Senior</option>
+              <option>Lead</option>
+            </select></label
+          >
+          <label
+            >Work mode<select name="work_mode">
+              <option value="">Any mode</option>
+              <option>On-site</option>
+              <option>Hybrid</option>
+              <option>Remote</option>
+            </select></label
+          >
+          <label
+            >Currency<select name="currency">
+              <option value="">Local currency</option>
+              <option>INR</option>
+              <option>USD</option>
+              <option>GBP</option>
+              <option>CAD</option>
+              <option>AUD</option>
+              <option>EUR</option>
+            </select></label
+          >
+        </div>
+        <div id="memory" hidden></div>
+        <label class="check"
+          ><input type="checkbox" name="remember" /> Remember location, country,
+          seniority, work mode and currency after a successful search</label
+        >
+        <div class="actions">
+          <small id="model">Checking Ollama…</small
+          ><button class="primary" disabled>
+            Build search plan <span>→</span>
+          </button>
+        </div>
+      </form>
+      <div class="hint" id="setup"></div>
+      <section id="recent"></section>
+    </template>
+  </body>
+</html>
